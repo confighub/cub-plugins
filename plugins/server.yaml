@@ -1,0 +1,4 @@
+name: server
+source: confighub/cub-server
+commands: [server]
+prompt: false
