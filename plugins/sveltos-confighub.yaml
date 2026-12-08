@@ -1,0 +1,5 @@
+name: sveltos-confighub
+source: confighub/sveltos-confighub
+commands: [sveltos]
+minCubVersion: v0.8.13
+prompt: false
