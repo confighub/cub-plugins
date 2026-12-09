@@ -1,0 +1,5 @@
+name: kubara-confighub
+source: confighub/kubara-confighub
+commands: [kubara]
+minCubVersion: v0.10.0
+prompt: false
